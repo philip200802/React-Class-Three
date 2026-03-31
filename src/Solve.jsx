@@ -5,7 +5,7 @@ const Solve = () => {
     const [isLoading, setIsLoading] = useState(true)
 
     useEffect(() => {
-        fetch('https://music-api-6.onrender.com/')
+        fetch('https://music-api-6.onrender.com/songs')
             .then(res => res.json())
             .then(result => {
                 setFoods(result)
@@ -25,7 +25,10 @@ const Solve = () => {
                     <div>
                         {foods.map(food =>
                         (
+
+                            // <img src={food.image} alt={food.title} width='200px' height='200px' />      
                             <p>{food.id}. {food.title} by {food.artist}</p>
+
                         )
                         )}
                     </div>
