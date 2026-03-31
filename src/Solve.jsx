@@ -31,6 +31,7 @@ const Solve = () => {
 
                         )
                         )}
+                        get data from the api and display it here
                     </div>
                 )
             }
