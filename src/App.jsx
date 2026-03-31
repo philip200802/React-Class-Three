@@ -1,6 +1,7 @@
 import React from 'react'
 import Home from './Home'
 import Button from './components/Button'
+import Solve from './Solve'
 const App = () => {
   const test1 = () =>{
     alert(`I am the multiply button`)
@@ -14,7 +15,8 @@ const App = () => {
   return (
 
 <>
-<Button></Button>
+<Solve></Solve>
+{/* <Button></Button> */}
  {/* <Home></Home>  */}
  <Button title= 'Subtract' backgroundColor = 'bg-warning' border='border border-none' padding= ' px-4 py-3' color= 'text-white' test ={test3}></Button>
 <Button title= 'Add' backgroundColor= 'bg-danger'border='border border-none' padding= ' px-4 py-3' color= 'text-white' test ={test2}></Button>
